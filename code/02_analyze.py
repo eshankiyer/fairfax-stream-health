@@ -198,7 +198,7 @@ for ax, code in zip(axes.flat, order):
     color = BLUE if r.usgs_significant == "yes" else MUTED
     f = stats.linregress(g.year, g.ibi)
     ax.plot([g.year.min(), g.year.max()], [f.intercept + f.slope * v for v in (g.year.min(), g.year.max())], color=color, lw=2)
-    ax.plot(g.year, g.ibi, "o", ms=5, mfc=INK, mec="white", mew=0.8)
+    ax.plot(g.year, g.ibi, "o", ms=5, mfc=INK, mec="white", mew=0.8, clip_on=False, zorder=3)
     ax.set_title(SHORT[code], fontsize=8.2, loc="left", weight="bold" if color == BLUE else "normal", color=INK, pad=13)
     ax.text(0, 1.03, f"{r.usgs_change_per_year:+.1f} a year".replace("-", "\u2212"), transform=ax.transAxes, fontsize=7.5, color=MUTED)
     ax.set(ylim=(0, 100), yticks=[0, 20, 40, 60, 80, 100], xticks=[2008, 2012, 2017], xlim=(2007.3, 2017.7))
@@ -212,6 +212,6 @@ for ax in axes.flat[len(order):]:
 axes[1, 4].tick_params(labelbottom=True)
 fig.text(0.02, 0.96, "Year-by-year benthic index at the 14 stations", fontsize=12.5, weight="bold")
 fig.text(0.02, 0.925, "Below 20 very poor, 20 to 40 poor, 40 to 60 fair, 60 to 80 good, 80 and up excellent", fontsize=8.5, color=MUTED)
-fig.text(0.02, 0.015, f"Source: scores read off USGS SIR 2023-5027, figure 78 (about \u00b11 point). {CREDIT}", fontsize=7, color=MUTED)
+fig.text(0.02, 0.015, f"Sources: USGS data release, doi.org/10.5066/P95S9RFV (yearly scores); USGS SIR 2023-5027, table 37 (trends). {CREDIT}", fontsize=7, color=MUTED)
 fig.subplots_adjust(left=0.04, right=0.985, top=0.84, bottom=0.085, hspace=0.5, wspace=0.12)
 fig.savefig(FIG / "station_scores.png")

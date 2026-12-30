@@ -54,7 +54,7 @@ for b in [
     "**Fewer very poor sites, perhaps:** along the trend line their share falls from 28% to 14%. One test supports this (p = 0.04) and "
     "another falls short (p = 0.08), so treat it as a question to check.",
     "**Fixed stations:** Flatlick Branch, Big Rocky Run, South Fork Little Difficult Run and Difficult Run rose by 3 to 6 points a year on a "
-    "100-point index. All 14 together rose 1.8 a year, or 1.4 when 2009, the lowest year, is left out.",
+    "100-point index. All 14 together rose 1.7 a year, or 1.4 when 2009, the lowest year, is left out.",
     "**Good and bad years are shared:** both data sets dip in 2009 and 2012 (r = 0.72 over 10 years). A shared cause such as weather is likely, "
     "so one year\u2019s rise or fall says little by itself.",
 ]:
@@ -66,14 +66,13 @@ para("Insects, worms and other small streambed animals are sampled and scored 0 
      "checked with a rank test. A station counts as improved where USGS found p \u2264 0.10. Sampling ranges treat each year\u2019s sites as a simple random sample.")
 head("Checked against published figures")
 para("The index recomputed from the county\u2019s percentages matches its published value in 21 of 22 years after rounding (2015 gives 2.7, not 2.8). "
-     "Station trends match the USGS table within 0.1 point a year, and 11 of 14 stations moved up a rating from 2009 to 2017, as USGS reports.")
+     "Station trends match the USGS table at all 14 stations, to the one decimal it prints, and 11 of 14 stations moved up a rating from 2009 to 2017, as USGS reports.")
 head("Limits")
-para("Scores and locations for the county\u2019s random sites were not found online, so the map shows only the 14 USGS stations and stops at 2017. Their "
-     "yearly scores were read off a published chart, to about 1 point; USGS offers the exact values. The county table lists identical "
+para("Scores and locations for the county\u2019s random sites were not found online, so the map shows only the 14 USGS stations and stops at 2017. The county table lists identical "
      "percentages for 2010 and 2016, which is worth asking about. Nutrient, bacteria and fish data were left out. Nothing here shows why a stream changed.")
 head("Sources")
 para("Fairfax County Watershed Monitoring page, Stream Quality Index table (read Dec 30, 2026). Fairfax County biological monitoring procedures manual. Webber and others, 2023, "
-     "USGS SIR 2023-5027, figure 78 and table 37. Exact station data: Porter and others, 2021, doi.org/10.5066/P95S9RFV. "
+     "USGS SIR 2023-5027, table 37. Yearly station scores: Porter and others, 2020, USGS data release, doi.org/10.5066/P95S9RFV. "
      "Map outlines: U.S. Census Bureau, 2016.", 8.5, after=3)
 doc.core_properties.author = ""
 doc.core_properties.title = "Is stream health in Fairfax County getting better?"
