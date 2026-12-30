@@ -1,0 +1,257 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.332429,
+     38.884695
+    ]
+   },
+   "properties": {
+    "station": "Difficult Run above Fox Lake",
+    "usgs_id": "01645704",
+    "ibi_change_per_year_2008_2017": 3.1,
+    "significant_p_0.10": "yes",
+    "mean_ibi": 44.9,
+    "marker-color": "#257de0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.33775,
+     38.909944
+    ]
+   },
+   "properties": {
+    "station": "Little Difficult Run near Vienna",
+    "usgs_id": "01645745",
+    "ibi_change_per_year_2008_2017": 1.3,
+    "significant_p_0.10": "no",
+    "mean_ibi": 65.3,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.338263,
+     38.908889
+    ]
+   },
+   "properties": {
+    "station": "South Fork Little Difficult Run above mouth",
+    "usgs_id": "01645762",
+    "ibi_change_per_year_2008_2017": 3.2,
+    "significant_p_0.10": "yes",
+    "mean_ibi": 57.0,
+    "marker-color": "#257de0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.257639,
+     38.939028
+    ]
+   },
+   "properties": {
+    "station": "Old Courthouse Spring Branch near Vienna",
+    "usgs_id": "01645844",
+    "ibi_change_per_year_2008_2017": -0.7,
+    "significant_p_0.10": "no",
+    "mean_ibi": 41.4,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.288639,
+     38.985167
+    ]
+   },
+   "properties": {
+    "station": "Captain Hickory Run at Route 681",
+    "usgs_id": "01645940",
+    "ibi_change_per_year_2008_2017": -0.5,
+    "significant_p_0.10": "no",
+    "mean_ibi": 53.8,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.175674,
+     38.959777
+    ]
+   },
+   "properties": {
+    "station": "Dead Run at Whann Avenue",
+    "usgs_id": "01646305",
+    "ibi_change_per_year_2008_2017": 0.8,
+    "significant_p_0.10": "no",
+    "mean_ibi": 23.6,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.149361,
+     38.799806
+    ]
+   },
+   "properties": {
+    "station": "Indian Run at Bren Mar Drive",
+    "usgs_id": "01652789",
+    "ibi_change_per_year_2008_2017": 4.1,
+    "significant_p_0.10": "no",
+    "mean_ibi": 31.8,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.145139,
+     38.804167
+    ]
+   },
+   "properties": {
+    "station": "Turkeycock Run at Edsall Road",
+    "usgs_id": "01652860",
+    "ibi_change_per_year_2008_2017": 2.0,
+    "significant_p_0.10": "no",
+    "mean_ibi": 40.1,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.066944,
+     38.74375
+    ]
+   },
+   "properties": {
+    "station": "Paul Spring Branch above North Branch",
+    "usgs_id": "01653717",
+    "ibi_change_per_year_2008_2017": 1.3,
+    "significant_p_0.10": "no",
+    "mean_ibi": 25.7,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.431905,
+     38.88239
+    ]
+   },
+   "properties": {
+    "station": "Flatlick Branch above Frog Branch",
+    "usgs_id": "01656903",
+    "ibi_change_per_year_2008_2017": 6.1,
+    "significant_p_0.10": "yes",
+    "mean_ibi": 44.2,
+    "marker-color": "#257de0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.430472,
+     38.881139
+    ]
+   },
+   "properties": {
+    "station": "Frog Branch above Flatlick Branch",
+    "usgs_id": "0165690673",
+    "ibi_change_per_year_2008_2017": 1.8,
+    "significant_p_0.10": "no",
+    "mean_ibi": 25.7,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.407778,
+     38.868167
+    ]
+   },
+   "properties": {
+    "station": "Big Rocky Run at Stringfellow Road",
+    "usgs_id": "0165694286",
+    "ibi_change_per_year_2008_2017": 4.7,
+    "significant_p_0.10": "yes",
+    "mean_ibi": 41.9,
+    "marker-color": "#257de0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.349694,
+     38.798
+    ]
+   },
+   "properties": {
+    "station": "Popes Head Creek tributary near Fairfax Station",
+    "usgs_id": "01657322",
+    "ibi_change_per_year_2008_2017": -0.2,
+    "significant_p_0.10": "no",
+    "mean_ibi": 21.6,
+    "marker-color": "#9a9a9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.380667,
+     38.78825
+    ]
+   },
+   "properties": {
+    "station": "Castle Creek at Newman Road",
+    "usgs_id": "01657394",
+    "ibi_change_per_year_2008_2017": -1.3,
+    "significant_p_0.10": "no",
+    "mean_ibi": 85.1,
+    "marker-color": "#9a9a9a"
+   }
+  }
+ ]
+}
